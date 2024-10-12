@@ -1,1 +1,1 @@
-# Search for email messages sent from one user to another.
+### Search for email messages sent from one user to another.
