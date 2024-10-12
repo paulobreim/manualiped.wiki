@@ -1,5 +1,5 @@
 # Search Tips<br><br>
-### 1. Search for e-mail messages sent from one user to another.
+### 1. Different ways to search emails.<br>
 In the search field type:<br>
 Communication\:From:"user1@domain1.com" AND Message\-Recipient\-Address:"user2@domain2.com"<br>
 **Message\-Recipient\-Address** will search the TO, CC, and BCC fields.<br><br>
