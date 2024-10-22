@@ -12,6 +12,10 @@ In the **Message\\\-Recipient\\\-Address** field, IPED-SearchApp will search in 
 You can also use the search properties with \*, like this:<br>
 Communication\\\:From:"user1@domain1.com" AND Message\\\-Recipient\-Address:"*@domain2.com"<br><br>
 
+**Messages to an user<br>
+(Communication\\\:Message-Recipient-Address:"user2@domain2.com"<br><br>
+
+
 **Messages communication between two dates**<br>
 Communication\\\:Date:[2023-09-11 TO 2023-09-31T12\\\:59\\\:59Z]
 
