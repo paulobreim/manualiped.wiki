@@ -13,7 +13,7 @@ You can also use the search properties with \*, like this:<br>
 Communication\\\:From:"user1@domain1.com" AND Message\\\-Recipient\-Address:"*@domain2.com"<br><br>
 
 **Messages to an user**<br>
-Communication\\\:Message-Recipient-Address:"user2@domain2.com"<br><br>
+Message\\\-Recipient\\\-Address:"user2@domain2.com"<br><br>
 
 
 **Messages communication between two dates**<br>
