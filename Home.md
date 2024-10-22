@@ -1,5 +1,5 @@
 # Search Tips<br><br>
-### 1. Different ways to search emails.<br>
+### 1. Different ways to search e-mails.<br>
 In the search field type:<br><br>
 **All messages from one user to another**<br>
 Communication\\\:From:"user1@domain1.com" AND Message\\\-Recipient\\\-Address:"user2@domain2.com"<br>
