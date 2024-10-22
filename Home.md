@@ -2,7 +2,7 @@
 ### 1. Different ways to search emails.<br>
 In the search field type:<br><br>
 **All messages from one user to another**<br>
-Communication\\:From:"user1@domain1.com" AND Message\\-Recipient\\-Address:"user2@domain2.com"<br>
+Communication\\\:From:"user1@domain1.com" AND Message\\-Recipient\\-Address:"user2@domain2.com"<br>
 In the **Message\\-Recipient\\-Address** field, IPED-SearchApp will search in the fields TO, CC and BCC.<br><br>
 
 **Messages from user A to user B, and vice versa**<br>You can use OR logical<br>
