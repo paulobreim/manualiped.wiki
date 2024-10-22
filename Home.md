@@ -14,3 +14,6 @@ Communication\:From:"user1@domain1.com" AND Message\-Recipient\-Address:"*@domai
 
 **Messages communication between two dates**<br>
 Communication\:Date:[2023-09-11 TO 2023-09-31T12\:59\:59Z]
+
+**Messages communication in a specific date**<br>
+Communication\:Date:[2023-06-23 TO 2023-06-23T12\:59\:59Z]
