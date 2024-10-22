@@ -12,7 +12,7 @@ In the **Message\\\-Recipient\\\-Address** field, IPED-SearchApp will search in 
 You can also use the search properties with \*, like this:<br>
 Communication\\\:From:"user1@domain1.com" AND Message\\\-Recipient\-Address:"*@domain2.com"<br><br>
 
-**Messages to an user<br>
+**Messages to an user**<br>
 (Communication\\\:Message-Recipient-Address:"user2@domain2.com"<br><br>
 
 
