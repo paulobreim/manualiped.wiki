@@ -1,3 +1,7 @@
+===IPED Tasks===
+*SkipCommitedTask
+**Função
+aaaa
 # Search Tips<br><br>
 ### 1. Different ways to search e-mails.<br>
 In the search field type:<br><br>
