@@ -5,16 +5,11 @@
 **Como Funciona:** Analisa tipo de executável, packers, compiladores e sinais de malware.  
 **Interpretação:** Relevante em análise de malware e investigação técnica avançada.  
 **Tempo alto:** Muitos executáveis.  
-
----
-
+---  
 ## **SignatureTask**
-**Função:** Identifica o tipo real do arquivo.
-
-**Como Funciona:** Analisa a assinatura binária (*magic numbers*) e ignora a extensão do arquivo.
-
-**Interpretação:** Essencial para detectar arquivos ocultos e arquivos com extensão renomeada de forma maliciosa.
-
+**Função:** Identifica o tipo real do arquivo.  
+**Como Funciona:** Analisa a assinatura binária (*magic numbers*) e ignora a extensão do arquivo.  
+**Interpretação:** Essencial para detectar arquivos ocultos e arquivos com extensão renomeada de forma maliciosa.  
 **Tempo alto:** Muitos arquivos desconhecidos ou com tipos variados.
 
 ### 1. Different ways to search e-mails.<br>
