@@ -1,6 +1,6 @@
 # Explicação das Tasks do IPED
 
-## **DIETask**
+## **DIETask**  
 **Função:** Identifica arquivos executáveis e possíveis ameaças, baseado em "Detect It Easy".  
 **Como Funciona:** Analisa tipo de executável, packers, compiladores e sinais de malware.  
 **Interpretação:** Relevante em análise de malware e investigação técnica avançada.  
