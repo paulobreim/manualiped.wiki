@@ -2,10 +2,14 @@
 
 ## **DIETask**
 **Função:** Identifica arquivos executáveis e possíveis ameaças, baseado em "Detect It Easy".
+
 **Como Funciona:** Analisa tipo de executável, packers, compiladores e sinais de malware.
+
 **Interpretação:** Relevante em análise de malware e investigação técnica avançada.
 **Tempo alto:** Muitos executáveis.
+
 ---
+
 ## **SignatureTask**
 **Função:** Identifica o tipo real do arquivo.
 **Como Funciona:** Analisa a assinatura binária (*magic numbers*) e ignora a extensão do arquivo.
