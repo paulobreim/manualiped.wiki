@@ -12,8 +12,11 @@
 
 ## **SignatureTask**
 **Função:** Identifica o tipo real do arquivo.
+
 **Como Funciona:** Analisa a assinatura binária (*magic numbers*) e ignora a extensão do arquivo.
+
 **Interpretação:** Essencial para detectar arquivos ocultos e arquivos com extensão renomeada de forma maliciosa.
+
 **Tempo alto:** Muitos arquivos desconhecidos ou com tipos variados.
 
 ### 1. Different ways to search e-mails.<br>
